@@ -1,0 +1,352 @@
+[
+  {
+    "id": "pull out all the stops",
+    "en": "pull out all the stops",
+    "ko": "모든 조치를 취하다",
+    "exampleEn": "The city pulled out all the stops to prepare for the international summit next week.",
+    "exampleKo": "시는 다음 주 국제 정상회의를 준비하기 위해 모든 조치를 취했다."
+  },
+  {
+    "id": "proctor",
+    "en": "proctor",
+    "ko": "감독관, 감독하다",
+    "exampleEn": "The proctor collected our phones before the exam and reminded us not to talk.",
+    "exampleKo": "시험 감독관은 시험 전에 우리 휴대폰을 걷고 떠들지 말라고 당부했다."
+  },
+  {
+    "id": "assault",
+    "en": "assault",
+    "ko": "폭행하다",
+    "exampleEn": "Police say the man assaulted a subway worker after being asked to leave the train.",
+    "exampleKo": "경찰에 따르면 그 남성은 열차에서 내려 달라는 요청을 받은 뒤 지하철 직원을 폭행했다."
+  },
+  {
+    "id": "steal the spotlight",
+    "en": "steal the spotlight",
+    "ko": "주목을 독차지하다",
+    "exampleEn": "The rookie stole the spotlight with two goals in his first professional game.",
+    "exampleKo": "그 신인 선수는 프로 데뷔전에서 두 골을 넣으며 주목을 독차지했다."
+  },
+  {
+    "id": "fall foliage",
+    "en": "fall foliage",
+    "ko": "가을 단풍",
+    "exampleEn": "Thousands of visitors flock to the mountains every October to see the fall foliage.",
+    "exampleKo": "매년 10월이면 수많은 사람이 가을 단풍을 보러 산으로 몰려든다."
+  },
+  {
+    "id": "plunge",
+    "en": "plunge",
+    "ko": "급락하다",
+    "exampleEn": "Oil prices plunged more than 10 percent after major producers agreed to boost output.",
+    "exampleKo": "주요 산유국들이 증산에 합의하자 유가가 10% 넘게 급락했다."
+  },
+  {
+    "id": "plummet",
+    "en": "plummet",
+    "ko": "급락하다",
+    "exampleEn": "Stock prices plummeted after the company announced weaker-than-expected earnings.",
+    "exampleKo": "회사가 예상보다 부진한 실적을 발표하자 주가가 급락했다."
+  },
+  {
+    "id": "heirloom",
+    "en": "heirloom",
+    "ko": "가보",
+    "exampleEn": "This silver necklace is a family heirloom passed down from my great-grandmother.",
+    "exampleKo": "이 은목걸이는 증조할머니 때부터 물려 내려온 우리 집안의 가보다."
+  },
+  {
+    "id": "vetted",
+    "en": "vetted",
+    "ko": "철저히 검증된",
+    "exampleEn": "The app only connects users with vetted professionals who have passed background checks.",
+    "exampleKo": "그 앱은 신원 조회를 통과한, 철저히 검증된 전문가만 사용자와 연결해 준다."
+  },
+  {
+    "id": "crack down",
+    "en": "crack down",
+    "ko": "단속하다",
+    "exampleEn": "The government plans to crack down on illegal street racing this summer.",
+    "exampleKo": "정부는 이번 여름 불법 도로 경주를 단속할 계획이다."
+  },
+  {
+    "id": "divert",
+    "en": "divert",
+    "ko": "전환하다",
+    "exampleEn": "The city decided to divert funds from road projects to public housing.",
+    "exampleKo": "시는 도로 사업 예산을 공공주택 쪽으로 돌리기로 했다."
+  },
+  {
+    "id": "impair",
+    "en": "impair",
+    "ko": "손상시키다",
+    "exampleEn": "Lack of sleep can impair your judgment as much as drinking alcohol.",
+    "exampleKo": "잠이 부족하면 술을 마신 것만큼이나 판단력이 떨어질 수 있다."
+  },
+  {
+    "id": "put the cost of a at b",
+    "en": "put the cost of A at B",
+    "ko": "A의 비용을 B로 추산하다",
+    "exampleEn": "Experts put the cost of the flood damage at more than two billion dollars.",
+    "exampleKo": "전문가들은 홍수 피해 비용을 20억 달러 이상으로 추산했다."
+  },
+  {
+    "id": "slash",
+    "en": "slash",
+    "ko": "베다, 삭감하다",
+    "exampleEn": "Someone slashed the tires of several cars parked on our street last night.",
+    "exampleKo": "어젯밤 누군가 우리 동네 길가에 주차된 차 여러 대의 타이어를 칼로 그었다."
+  },
+  {
+    "id": "dodge",
+    "en": "dodge",
+    "ko": "피하다",
+    "exampleEn": "The boy dodged the ball and laughed as it hit the wall behind him.",
+    "exampleKo": "소년은 공을 피하고는 공이 뒤쪽 벽에 맞자 웃음을 터뜨렸다."
+  },
+  {
+    "id": "intoxicate",
+    "en": "intoxicate",
+    "ko": "취하게 하다",
+    "exampleEn": "Even a small amount of alcohol can intoxicate people who rarely drink.",
+    "exampleKo": "술을 거의 마시지 않는 사람은 적은 양에도 취할 수 있다."
+  },
+  {
+    "id": "stagger",
+    "en": "stagger",
+    "ko": "비틀거리다",
+    "exampleEn": "He staggered out of the bar and nearly fell into the street.",
+    "exampleKo": "그는 비틀거리며 술집을 나서다 길에 넘어질 뻔했다."
+  },
+  {
+    "id": "staggering",
+    "en": "staggering",
+    "ko": "충격적인, 믿기 어려운",
+    "exampleEn": "The company reported a staggering loss of five billion dollars last year.",
+    "exampleKo": "그 회사는 지난해 50억 달러라는 믿기 어려운 손실을 냈다고 밝혔다."
+  },
+  {
+    "id": "astounding",
+    "en": "astounding",
+    "ko": "충격적인, 믿기 어려운",
+    "exampleEn": "The young pianist played with astounding skill for someone only twelve years old.",
+    "exampleKo": "그 어린 피아니스트는 겨우 열두 살이라고는 믿기 어려운 실력으로 연주했다."
+  },
+  {
+    "id": "rubble",
+    "en": "rubble",
+    "ko": "잔해",
+    "exampleEn": "Rescue workers searched through the rubble for survivors after the earthquake.",
+    "exampleKo": "지진 이후 구조대원들이 생존자를 찾아 잔해를 뒤졌다."
+  },
+  {
+    "id": "anomaly",
+    "en": "anomaly",
+    "ko": "이상소견",
+    "exampleEn": "The doctor noticed a small anomaly on the X-ray and ordered more tests.",
+    "exampleKo": "의사는 엑스레이에서 작은 이상 소견을 발견하고 추가 검사를 지시했다."
+  },
+  {
+    "id": "skewed",
+    "en": "skewed",
+    "ko": "왜곡된",
+    "exampleEn": "The survey results were skewed because most respondents were college students.",
+    "exampleKo": "응답자 대부분이 대학생이어서 설문 결과가 왜곡되었다."
+  },
+  {
+    "id": "random draw",
+    "en": "random draw",
+    "ko": "무작위 추첨",
+    "exampleEn": "Tickets for the final concert will be sold through a random draw.",
+    "exampleKo": "마지막 공연 티켓은 무작위 추첨으로 판매된다."
+  },
+  {
+    "id": "status quo",
+    "en": "status quo",
+    "ko": "현상 유지",
+    "exampleEn": "Many voters are tired of the status quo and want real change.",
+    "exampleKo": "많은 유권자가 현상 유지에 지쳐 진정한 변화를 원하고 있다."
+  },
+  {
+    "id": "indefinitely",
+    "en": "indefinitely",
+    "ko": "무기한으로",
+    "exampleEn": "The concert has been postponed indefinitely due to the singer's health problems.",
+    "exampleKo": "가수의 건강 문제로 콘서트가 무기한 연기되었다."
+  },
+  {
+    "id": "gain ground",
+    "en": "gain ground",
+    "ko": "지지를 얻다",
+    "exampleEn": "The idea of a four-day workweek is gaining ground among young workers.",
+    "exampleKo": "주 4일 근무제가 젊은 직장인들 사이에서 지지를 얻고 있다."
+  },
+  {
+    "id": "lose ground",
+    "en": "lose ground",
+    "ko": "지지를 잃다",
+    "exampleEn": "The ruling party has lost ground in recent polls after the tax scandal.",
+    "exampleKo": "여당은 세금 스캔들 이후 최근 여론조사에서 지지를 잃었다."
+  },
+  {
+    "id": "powerhouse team",
+    "en": "powerhouse team",
+    "ko": "강력한 우승후보",
+    "exampleEn": "Few expected the small-town club to beat a powerhouse team like that in the final.",
+    "exampleKo": "작은 마을의 클럽이 결승에서 그런 강력한 우승 후보를 꺾으리라고 예상한 사람은 거의 없었다."
+  },
+  {
+    "id": "reeling from",
+    "en": "reeling from",
+    "ko": "충격받다",
+    "exampleEn": "The small coastal town is still reeling from last week's deadly flood.",
+    "exampleKo": "작은 해안 마을은 지난주 인명 피해를 낸 홍수로 여전히 큰 충격에 빠져 있다."
+  },
+  {
+    "id": "heist",
+    "en": "heist",
+    "ko": "도난",
+    "exampleEn": "Thieves escaped with millions of dollars in jewelry after a daring museum heist.",
+    "exampleKo": "대담한 박물관 도난 사건에서 도둑들이 수백만 달러어치 보석을 들고 달아났다."
+  },
+  {
+    "id": "quell",
+    "en": "quell",
+    "ko": "진압하다, 가라앉히다",
+    "exampleEn": "Police were sent in to quell the riot that broke out after the match.",
+    "exampleKo": "경기 후 벌어진 폭동을 진압하기 위해 경찰이 투입되었다."
+  },
+  {
+    "id": "resurgence",
+    "en": "resurgence",
+    "ko": "부활, 재기",
+    "exampleEn": "Record stores are enjoying a resurgence as young people rediscover vinyl.",
+    "exampleKo": "젊은 세대가 LP의 매력을 재발견하면서 음반 가게들이 부활하고 있다."
+  },
+  {
+    "id": "thaw",
+    "en": "thaw",
+    "ko": "녹다",
+    "exampleEn": "The ice on the lake began to thaw as temperatures rose in early March.",
+    "exampleKo": "3월 초 기온이 오르자 호수의 얼음이 녹기 시작했다."
+  },
+  {
+    "id": "mint-condition",
+    "en": "mint-condition",
+    "ko": "최상급의",
+    "exampleEn": "He sold a mint-condition copy of the first issue for a record price.",
+    "exampleKo": "그는 최상급 상태의 창간호를 기록적인 가격에 팔았다."
+  },
+  {
+    "id": "put on airs",
+    "en": "put on airs",
+    "ko": "잘난척하다",
+    "exampleEn": "She never puts on airs, even though she is one of the richest people in town.",
+    "exampleKo": "그녀는 동네에서 손꼽히는 부자인데도 절대 잘난 척하지 않는다."
+  },
+  {
+    "id": "reincarnation",
+    "en": "reincarnation",
+    "ko": "부활",
+    "exampleEn": "The new model is a reincarnation of the classic car that was popular in the 1970s.",
+    "exampleKo": "이 새 모델은 1970년대에 인기를 끌었던 클래식 자동차의 부활이다."
+  },
+  {
+    "id": "armchair expert",
+    "en": "armchair expert",
+    "ko": "방구석 전문가",
+    "exampleEn": "Every armchair expert online seems to know exactly how the coach should run the team.",
+    "exampleKo": "온라인의 방구석 전문가들은 하나같이 감독이 팀을 어떻게 운영해야 하는지 다 아는 것 같다."
+  },
+  {
+    "id": "earnest",
+    "en": "earnest",
+    "ko": "진심어린",
+    "exampleEn": "He made an earnest apology to the fans and promised to do better next season.",
+    "exampleKo": "그는 팬들에게 진심 어린 사과를 하고 다음 시즌에는 더 잘하겠다고 약속했다."
+  },
+  {
+    "id": "annul",
+    "en": "annul",
+    "ko": "무효화하다",
+    "exampleEn": "The court annulled the election results after finding evidence of widespread fraud.",
+    "exampleKo": "법원은 광범위한 부정 증거를 확인한 뒤 선거 결과를 무효화했다."
+  },
+  {
+    "id": "bang for the buck",
+    "en": "bang for the buck",
+    "ko": "가성비 최고의",
+    "exampleEn": "If you want the most bang for the buck, this laptop is hard to beat.",
+    "exampleKo": "가성비를 따진다면 이 노트북을 이길 제품이 별로 없다."
+  },
+  {
+    "id": "sharpen their competitive edge",
+    "en": "sharpen their competitive edge",
+    "ko": "경쟁력을 강화하다",
+    "exampleEn": "Small businesses are using AI tools to sharpen their competitive edge against larger rivals.",
+    "exampleKo": "소규모 기업들은 AI 도구를 활용해 대기업에 맞설 경쟁력을 강화하고 있다."
+  },
+  {
+    "id": "in the wake of ~",
+    "en": "in the wake of ~",
+    "ko": "~의 여파로, ~에 이어서",
+    "exampleEn": "Airport security was tightened across the country in the wake of the attack.",
+    "exampleKo": "그 공격의 여파로 전국 공항의 보안이 강화되었다."
+  },
+  {
+    "id": "revamp",
+    "en": "revamp",
+    "ko": "개혁하다, 혁신하다",
+    "exampleEn": "The government plans to revamp the college entrance system starting next year.",
+    "exampleKo": "정부는 내년부터 대학 입시 제도를 개혁할 계획이다."
+  },
+  {
+    "id": "pay upfront",
+    "en": "pay upfront",
+    "ko": "선불로 내다",
+    "exampleEn": "Customers who pay upfront for a full year get a 20 percent discount.",
+    "exampleKo": "1년치를 선불로 내는 고객은 20% 할인을 받는다."
+  },
+  {
+    "id": "up for grabs",
+    "en": "up for grabs",
+    "ko": "잡는 사람이 임자",
+    "exampleEn": "A few free tickets are still up for grabs, so come early if you want one.",
+    "exampleKo": "무료 티켓이 아직 몇 장 남아 있으니, 먼저 오는 사람이 임자예요. 일찍 오세요."
+  },
+  {
+    "id": "get underway",
+    "en": "get underway",
+    "ko": "착수하다, 본격적으로 시작하다",
+    "exampleEn": "Construction of the new stadium is expected to get underway early next spring.",
+    "exampleKo": "새 경기장 건설은 내년 초봄에 착수될 예정이다."
+  },
+  {
+    "id": "bona fide",
+    "en": "bona fide",
+    "ko": "진짜의",
+    "exampleEn": "The auction house confirmed that the painting is a bona fide Picasso.",
+    "exampleKo": "경매업체는 그 그림이 진짜 피카소 작품이라고 확인했다."
+  },
+  {
+    "id": "ricochet",
+    "en": "ricochet",
+    "ko": "튕겨나오다",
+    "exampleEn": "The ball ricocheted off the goalpost and rolled into the net.",
+    "exampleKo": "공이 골대를 맞고 튕겨 나와 골망 안으로 굴러 들어갔다."
+  },
+  {
+    "id": "moocher",
+    "en": "moocher",
+    "ko": "빌붙는 사람",
+    "exampleEn": "My roommate is a moocher who eats my food but never buys groceries.",
+    "exampleKo": "내 룸메이트는 내 음식은 먹으면서 장은 한 번도 안 보는, 빌붙는 사람이다."
+  },
+  {
+    "id": "come down to ~",
+    "en": "come down to ~",
+    "ko": "결국 ~에 달려있다.",
+    "exampleEn": "In the end, the election will come down to a few thousand votes in key states.",
+    "exampleKo": "결국 이번 선거는 주요 주에서 나오는 몇천 표에 달려 있을 것이다."
+  }
+]
