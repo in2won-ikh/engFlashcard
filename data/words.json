@@ -348,5 +348,103 @@
     "ko": "결국 ~에 달려있다.",
     "exampleEn": "In the end, the election will come down to a few thousand votes in key states.",
     "exampleKo": "결국 이번 선거는 주요 주에서 나오는 몇천 표에 달려 있을 것이다."
+  },
+  {
+    "id": "nip ~ in the bud",
+    "en": "nip ~ in the bud",
+    "ko": "~의 싹을 자르다",
+    "exampleEn": "Health officials acted quickly to nip the outbreak in the bud before it spread to other cities.",
+    "exampleKo": "보건 당국은 발병이 다른 도시로 번지기 전에 신속히 대응해 싹을 잘랐다."
+  },
+  {
+    "id": "hit rock bottom",
+    "en": "hit rock bottom",
+    "ko": "최악의 상황에 이르다",
+    "exampleEn": "After losing his job and his savings, he felt he had finally hit rock bottom.",
+    "exampleKo": "직장과 저축을 모두 잃은 뒤, 그는 마침내 바닥까지 떨어졌다고 느꼈다."
+  },
+  {
+    "id": "legislature",
+    "en": "legislature",
+    "ko": "입법원, 사법부",
+    "exampleEn": "The state legislature passed a new law requiring all schools to offer free breakfast.",
+    "exampleKo": "주 의회는 모든 학교가 무료 아침 식사를 제공하도록 하는 새 법을 통과시켰다."
+  },
+  {
+    "id": "spearhead",
+    "en": "spearhead",
+    "ko": "선봉하다, 앞장서서 이끌다",
+    "exampleEn": "The mayor spearheaded a campaign to plant ten thousand trees across the city.",
+    "exampleKo": "시장은 도시 전역에 나무 만 그루를 심는 캠페인에 앞장섰다."
+  },
+  {
+    "id": "windfall",
+    "en": "windfall",
+    "ko": "뜻밖의 횡재",
+    "exampleEn": "The company used its unexpected windfall from the lawsuit to pay off all its debts.",
+    "exampleKo": "그 회사는 소송에서 얻은 뜻밖의 횡재로 빚을 모두 갚았다."
+  },
+  {
+    "id": "hover",
+    "en": "hover",
+    "ko": "제자리에 가만히 떠있다",
+    "exampleEn": "A small drone hovered above the stadium, filming the crowd during the concert.",
+    "exampleKo": "작은 드론이 경기장 위에 가만히 떠서 콘서트 내내 관중을 촬영했다."
+  },
+  {
+    "id": "at the helm of ~",
+    "en": "at the helm of ~",
+    "ko": "~의 수장 자리에 있는, ~를 이끌고 있는",
+    "exampleEn": "She has been at the helm of the company for over a decade, guiding it through two crises.",
+    "exampleKo": "그녀는 10년 넘게 회사를 이끌며 두 번의 위기를 헤쳐 왔다."
+  },
+  {
+    "id": "discourse",
+    "en": "discourse",
+    "ko": "담화(=conversation)",
+    "exampleEn": "The professor encouraged open discourse among students with very different political views.",
+    "exampleKo": "교수는 정치적 견해가 매우 다른 학생들 사이의 열린 대화를 장려했다."
+  },
+  {
+    "id": "playbook",
+    "en": "playbook",
+    "ko": "전략집",
+    "exampleEn": "The new coach brought a fresh playbook that helped the team win five games in a row.",
+    "exampleKo": "새 감독이 들고 온 새로운 전략 덕분에 팀은 5연승을 거뒀다."
+  },
+  {
+    "id": "oracle",
+    "en": "oracle",
+    "ko": "현자, 예언자",
+    "exampleEn": "Investors treat the famous billionaire like an oracle, hanging on his every word about the market.",
+    "exampleKo": "투자자들은 그 유명한 억만장자를 현자처럼 여기며 시장에 관한 그의 말 한마디 한마디에 귀를 기울인다."
+  },
+  {
+    "id": "legacy",
+    "en": "legacy",
+    "ko": "유산",
+    "exampleEn": "The artist left behind a rich legacy of paintings that are still admired today.",
+    "exampleKo": "그 화가는 오늘날까지도 사랑받는 풍성한 그림 유산을 남겼다."
+  },
+  {
+    "id": "enduring",
+    "en": "enduring",
+    "ko": "오랫동안 지속되는(참고: endure 견디다)",
+    "exampleEn": "Their enduring friendship began in elementary school and has lasted more than fifty years.",
+    "exampleKo": "그들의 변치 않는 우정은 초등학교 때 시작되어 50년 넘게 이어지고 있다."
+  },
+  {
+    "id": "blunder",
+    "en": "blunder",
+    "ko": "어처구니 없는 큰 실수",
+    "exampleEn": "Sending the confidential report to the wrong client was a costly blunder for the firm.",
+    "exampleKo": "기밀 보고서를 엉뚱한 고객에게 보낸 것은 회사에 큰 손실을 안긴 어처구니없는 실수였다."
+  },
+  {
+    "id": "draw",
+    "en": "draw",
+    "ko": "추첨",
+    "exampleEn": "The winners of the free concert tickets will be chosen in a random draw on Friday.",
+    "exampleKo": "무료 콘서트 티켓 당첨자는 금요일에 무작위 추첨으로 뽑힌다."
   }
 ]
