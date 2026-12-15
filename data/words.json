@@ -446,5 +446,54 @@
     "ko": "추첨",
     "exampleEn": "The winners of the free concert tickets will be chosen in a random draw on Friday.",
     "exampleKo": "무료 콘서트 티켓 당첨자는 금요일에 무작위 추첨으로 뽑힌다."
+  },
+  {
+    "id": "keep one's business afloat",
+    "en": "keep one's business afloat",
+    "ko": "어려움 속에서 사업을 유지하다",
+    "exampleEn": "Many restaurant owners took out loans just to keep their business afloat during the pandemic.",
+    "exampleKo": "많은 식당 주인들이 팬데믹 기간에 사업을 버텨 내려고 대출까지 받았다."
+  },
+  {
+    "id": "fill an order",
+    "en": "fill an order",
+    "ko": "주문을 처리하다",
+    "exampleEn": "The warehouse is short-staffed, so it takes almost a week to fill an order.",
+    "exampleKo": "창고에 일손이 부족해서 주문 하나를 처리하는 데 거의 일주일이 걸린다."
+  },
+  {
+    "id": "complicit",
+    "en": "complicit",
+    "ko": "(좋지 못한 일에) 연루된",
+    "exampleEn": "Critics argue that the bank was complicit, since it ignored clear signs of money laundering.",
+    "exampleKo": "비평가들은 그 은행이 돈세탁의 명백한 징후를 무시했으니 사실상 연루된 것이라고 주장한다."
+  },
+  {
+    "id": "be complicit in",
+    "en": "be complicit in",
+    "ko": "안좋은 일에 연루되다",
+    "exampleEn": "Several officials were found to be complicit in the cover-up of the factory accident.",
+    "exampleKo": "공장 사고 은폐에 공무원 여러 명이 연루된 것으로 드러났다."
+  },
+  {
+    "id": "grossly",
+    "en": "grossly",
+    "ko": "심하게, 역겹게",
+    "exampleEn": "The report found that the city had grossly underestimated the cost of the new stadium.",
+    "exampleKo": "보고서에 따르면 시는 새 경기장 건설 비용을 심하게 과소평가했다."
+  },
+  {
+    "id": "bulwark",
+    "en": "bulwark",
+    "ko": "방어벽",
+    "exampleEn": "The president described a free press as a bulwark against corruption and abuse of power.",
+    "exampleKo": "대통령은 언론의 자유를 부패와 권력 남용을 막는 방어벽이라고 표현했다."
+  },
+  {
+    "id": "be torn over",
+    "en": "be torn over",
+    "ko": "고민하다",
+    "exampleEn": "She is torn over whether to accept the job offer abroad or stay close to her family.",
+    "exampleKo": "그녀는 해외 일자리 제안을 받아들일지 가족 곁에 남을지 고민하고 있다."
   }
 ]
