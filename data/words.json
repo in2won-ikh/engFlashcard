@@ -495,5 +495,54 @@
     "ko": "고민하다",
     "exampleEn": "She is torn over whether to accept the job offer abroad or stay close to her family.",
     "exampleKo": "그녀는 해외 일자리 제안을 받아들일지 가족 곁에 남을지 고민하고 있다."
+  },
+  {
+    "id": "culinary",
+    "en": "culinary",
+    "ko": "음식의, 요리의",
+    "exampleEn": "The city is famous for its culinary traditions, attracting food lovers from all over the world.",
+    "exampleKo": "이 도시는 요리 전통으로 유명해서 전 세계의 미식가들이 찾아온다."
+  },
+  {
+    "id": "inscribe",
+    "en": "inscribe",
+    "ko": "새기다",
+    "exampleEn": "The names of the fallen soldiers were inscribed on the stone memorial.",
+    "exampleKo": "전사한 군인들의 이름이 돌 기념비에 새겨졌다."
+  },
+  {
+    "id": "intangible",
+    "en": "intangible",
+    "ko": "1. 명확하게 설명하기 어려운, 2. 무형의",
+    "exampleEn": "She felt an intangible sense of unease as soon as she walked into the empty house.",
+    "exampleKo": "그녀는 빈집에 들어서자마자 뭐라 설명하기 어려운 불안감을 느꼈다."
+  },
+  {
+    "id": "intangible cultural heritage",
+    "en": "intangible cultural heritage",
+    "ko": "무형문화재",
+    "exampleEn": "Kimjang, the tradition of making kimchi together, was listed as an intangible cultural heritage by UNESCO.",
+    "exampleKo": "함께 김치를 담그는 전통인 김장은 유네스코 무형문화재로 등재되었다."
+  },
+  {
+    "id": "go under the hammer",
+    "en": "go under the hammer",
+    "ko": "경매에 부쳐지다",
+    "exampleEn": "A rare painting by Van Gogh will go under the hammer in New York next month.",
+    "exampleKo": "반 고흐의 희귀한 그림이 다음 달 뉴욕에서 경매에 부쳐진다."
+  },
+  {
+    "id": "go up for auction",
+    "en": "go up for auction",
+    "ko": "경매에 부쳐지다",
+    "exampleEn": "The famous singer's guitar will go up for auction to raise money for charity.",
+    "exampleKo": "그 유명 가수의 기타가 자선 기금 마련을 위해 경매에 부쳐질 예정이다."
+  },
+  {
+    "id": "fetch",
+    "en": "fetch",
+    "ko": "(경매에서 어떤 가격에) 팔리다",
+    "exampleEn": "The antique vase was expected to fetch more than one million dollars at the auction.",
+    "exampleKo": "그 골동품 꽃병은 경매에서 100만 달러 이상에 팔릴 것으로 예상되었다."
   }
 ]
